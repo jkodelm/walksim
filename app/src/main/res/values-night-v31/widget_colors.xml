@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_on_container">#D0BCFF</color>
+    <color name="widget_on_content">#381E72</color>
+    <color name="widget_off_container">@android:color/system_neutral1_800</color>
+    <color name="widget_off_content">@android:color/system_neutral2_200</color>
+</resources>
